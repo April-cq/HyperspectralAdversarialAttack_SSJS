@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Dataset files
+*.mat
+*.h5
+*.npz
+*.npy
+
+# Logs
+*.log
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
